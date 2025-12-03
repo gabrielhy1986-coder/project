@@ -1,36 +1,52 @@
 <template>
-  <form @submit.prevent="submitForm">
+  <form @submit.prevent="submitForm" class="flex flex-col gap-4">
+
     <!-- Campo Usuario -->
-    <div>
-        <BaseInput label="Usuario" placeholder="Ingrese su Usuario"/>
-    </div>
+    <BaseInput
+      v-model="username"
+      label="Usuario"
+      placeholder="Ingrese su Usuario"
+    />
+
     <!-- Campo Contraseña -->
-    <div>
-        <BaseInput type="password" label="Contraseña" placeholder="Ingrese su Contraseña"/>
-    </div>
+    <BaseInput
+      v-model="password"
+      type="password"
+      label="Contraseña"
+      placeholder="Ingrese su Contraseña"
+    />
 
     <!-- Mensaje de error -->
-    <p v-if="errorMessage">
+    <p v-if="errorMessage" class="text-red-500 text-sm">
       {{ errorMessage }}
     </p>
 
     <!-- Botón -->
-    <BaseButton>Ingresar</BaseButton>
+    <BaseButton type="submit">
+      Ingresar
+    </BaseButton>
+
   </form>
 </template>
 
 <script setup lang="ts">
-import BaseButton from "@/shared/BaseButton.vue";
-import BaseInput from "@/shared/BaseInput.vue";
 import { ref } from "vue";
+import { useRouter } from "vue-router";
 
-// Datos básicos del formulario (solo frontend)
+import BaseInput from "@/shared/BaseInput.vue";
+import BaseButton from "@/shared/BaseButton.vue";
+
+import AuthService from "@/core/services/AuthService";
+
+const router = useRouter();
+
+// Datos del formulario
 const username = ref("");
 const password = ref("");
 const errorMessage = ref("");
 
-// Lógica simple solo del frontend (sin backend)
-const submitForm = () => {
+// Acción al enviar el formulario
+const submitForm = async () => {
   errorMessage.value = "";
 
   if (!username.value || !password.value) {
@@ -38,8 +54,16 @@ const submitForm = () => {
     return;
   }
 
+  try {
+    await AuthService.login(username.value, password.value);
+
+    // Redirige al dashboard
+    router.push("/dashboard");
+
+  } catch (error: any) {
+    errorMessage.value = error.message;
+  }
 };
 </script>
 
-<style scoped>
-</style>
+<style scoped></style>

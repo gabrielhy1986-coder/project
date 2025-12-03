@@ -1,9 +1,9 @@
 <template>
-  <Dashboard></Dashboard>
+  <LoginPage/>
 </template>
 
 <script lang="ts" setup>
-import Dashboard from './core/Dashboard.vue';
+import LoginPage from './auth/pages/LoginPage.vue';
 </script>
 
 <style scoped>

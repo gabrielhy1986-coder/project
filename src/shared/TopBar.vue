@@ -2,8 +2,7 @@
   <header >
     <!-- Sección izquierda: icono menú + logo -->
     <div>
-      <!-- Ícono menú -->
-       
+      <!-- Ícono menú -->       
       <Menu/>
       <FlexisurveyTitle/>
     </div>
@@ -11,7 +10,7 @@
     <!-- Sección derecha: icono usuario + texto -->
     <div>
       <span>
-        <FontAwesomeIcon :icon="['far', 'circle-user']" />
+        <UserMenu/>
       </span>
 
       <p>
@@ -22,9 +21,9 @@
 </template>
 
 <script setup lang="ts">
-import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 import FlexisurveyTitle from "./FlexisurveyTitle.vue";
 import Menu from "./Menu.vue";
+import UserMenu from "./UserMenu.vue";
 </script>
 
 <style scoped>

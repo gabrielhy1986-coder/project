@@ -1,10 +1,10 @@
 <template>
-
-      <!-- Topbar -->
-      <TopBar/>
+  <nav>
+    <TopBar/>
+  </nav>
+          
   <div>
-
-    
+        
     <!-- Contenido central -->
     <div>
       
