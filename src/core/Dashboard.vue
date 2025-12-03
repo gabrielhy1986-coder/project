@@ -4,11 +4,7 @@
       <TopBar/>
   <div>
 
-    <!-- LeftSidebar -->
-
-    <!-- RigthSidebar -->
-    <RightSideBar/>
-
+    
     <!-- Contenido central -->
     <div>
       

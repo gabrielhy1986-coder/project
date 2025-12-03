@@ -6,5 +6,5 @@
 
 <script lang="ts" setup>
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-// sin lógica extra
+
 </script>
