@@ -13,6 +13,4 @@ const app = createApp(App);
 
 app.component("FontAwesomeIcon", FontAwesomeIcon);
 
-
-
 app.mount('#app');
