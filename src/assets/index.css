@@ -5,11 +5,9 @@
 @tailwind utilities;
 
 html, body {
-    /* Asegura que no superen el 100% de la altura de la ventana (vh) */
   max-height: 100vh; 
-  /* Asegura que ocupen la altura completa si el contenido lo permite */
   height: 100%; 
-  overflow: hidden; /* Esto es opcional si quieres evitar el scroll total */
+  overflow: hidden; 
 }
 
 .aside-login-bg {
