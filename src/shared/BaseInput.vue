@@ -1,9 +1,9 @@
 <template>
-  <label>
+  <label class="flex flex-col mt-4 text-md">
     <span v-if="label">{{ label }}</span>
 
     <!-- INPUT -->
-    <input
+    <input class="m-1 border p-2 rounded-lg"
       v-if="kind === 'input'"
       :type="type"
       :placeholder="placeholder"

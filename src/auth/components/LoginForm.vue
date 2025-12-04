@@ -1,5 +1,5 @@
 <template>
-  <form @submit.prevent="submitForm" class="flex flex-col gap-4">
+  <form @submit.prevent="submitForm" class="flex flex-col">
 
     <!-- Campo Usuario -->
     <BaseInput
@@ -22,7 +22,7 @@
     </p>
 
     <!-- Botón -->
-    <BaseButton type="submit">
+    <BaseButton type="submit" class="bg-blue-500 mt-14 hover:bg-verde-personalizado hover:text-azul-personalizado">
       Ingresar
     </BaseButton>
 
@@ -50,7 +50,7 @@ const submitForm = async () => {
   errorMessage.value = "";
 
   if (!username.value || !password.value) {
-    errorMessage.value = "Todos los campos son obligatorios";
+    errorMessage.value = "* Todos los campos son obligatorios";
     return;
   }
 

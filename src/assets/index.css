@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@400..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+    /* Asegura que no superen el 100% de la altura de la ventana (vh) */
+  max-height: 100vh; 
+  /* Asegura que ocupen la altura completa si el contenido lo permite */
+  height: 100%; 
+  overflow: hidden; /* Esto es opcional si quieres evitar el scroll total */
+}
+
+.aside-login-bg {
+    background-image: url("@/assets/asideLogin.png");
+}
