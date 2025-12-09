@@ -3,7 +3,7 @@
 <main class="flex h-screen max-h-screen">
   <div class="flex h-screen">
       <section class="w-1/2 p-10 grid-flow-col items-center justify-center h-screen mx-16">
-        <FlexisurveyTitle/>
+        <FlexisurveyTitle class="sm:text-4xl md:text-5xl lg:text-7xl mt-10"/>
         <div >
             <h3 class="mt-14 font-semibold text-xl sm:text-lg md:text-2xl lg:text-4xl">
               BIENVENIDO

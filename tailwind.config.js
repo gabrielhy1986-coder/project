@@ -12,6 +12,7 @@ module.exports = {
         'verde-personalizado': '#A9FFAC',
       },
         fontFamily: {
+          'comic': ["Comic Relief", "system-ui"],
         'baloo': ["Baloo Thambi 2", "system-ui"], 
       },
     },

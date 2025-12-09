@@ -1,6 +1,6 @@
 <template>
   <nav>
-    <MenuButton @toggle="toggleMenu" />
+    <MenuButton @toggle="toggleMenu" class="text-azul-personalizado text-2xl"/>
 
     <div v-if="open">
       

@@ -5,10 +5,10 @@ import './assets/index.css'
 import { library } from "@fortawesome/fontawesome-svg-core";
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 
-import { faBars } from "@fortawesome/free-solid-svg-icons";
+import { faBars, faCirclePause } from "@fortawesome/free-solid-svg-icons";
 import { faUser, faCircleUser } from "@fortawesome/free-regular-svg-icons";
 
-library.add(faBars, faUser, faCircleUser);
+library.add(faBars, faUser, faCircleUser, faCirclePause);
 
 const app = createApp(App);
 

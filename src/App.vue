@@ -1,9 +1,10 @@
 <template>
-  <LoginPage/>
+  <CreateUser/>
 </template>
 
 <script lang="ts" setup>
-import LoginPage from './auth/pages/LoginPage.vue';
+
+import CreateUser from './users/pages/CreateUser.vue';
 </script>
 
 <style scoped>

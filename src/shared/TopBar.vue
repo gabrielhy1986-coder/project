@@ -1,19 +1,19 @@
 <template>
-  <header >
+  <header class= "h-14 static flex justify-between items-center px-4 border-b">
     <!-- Sección izquierda: icono menú + logo -->
-    <div>
+    <div class="flex items-center space-x-2">
       <!-- Ícono menú -->       
       <Menu/>
-      <FlexisurveyTitle/>
+      <FlexisurveyTitle class="flex"/>
     </div>
 
     <!-- Sección derecha: icono usuario + texto -->
-    <div>
+    <div class="flex items-center space-x-2">
       <span>
         <UserMenu/>
       </span>
 
-      <p>
+      <p class="text-lg font-semibold">
         Hola Administrador
       </p>
     </div>
