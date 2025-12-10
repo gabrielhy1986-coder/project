@@ -1,10 +1,9 @@
 <template>
-  <CreateUser/>
+  <SelectUser/>
 </template>
 
 <script lang="ts" setup>
-
-import CreateUser from './users/pages/CreateUser.vue';
+import SelectUser from './users/pages/SelectUser.vue';
 </script>
 
 <style scoped>

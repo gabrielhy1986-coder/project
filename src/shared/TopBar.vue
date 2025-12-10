@@ -1,5 +1,5 @@
 <template>
-  <header class= "h-14 static flex justify-between items-center px-4 border-b">
+  <header class= "h-14 flex justify-between items-center px-4 border-b">
     <!-- Sección izquierda: icono menú + logo -->
     <div class="flex items-center space-x-2">
       <!-- Ícono menú -->       

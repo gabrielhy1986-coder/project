@@ -1,7 +1,7 @@
 <template>
   <div>
 
-        <div class="flex flex-col w-64 h-full bg-azul-claro-personalizado p-4"> 
+        <div class="flex flex-col w-64 h-full bg-azul-claro-personalizado fixed"> 
           <button class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300"
       v-for="item in menu"
       :key="item.label"

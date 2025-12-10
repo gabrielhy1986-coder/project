@@ -2,7 +2,9 @@
     <header><TopBar/></header>
     
     <main class=" bg-azul-personalizado bg-opacity-50 h-screen">
-        <h2 class="flex p-5 font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-tight">CREE UN USUARIO</h2>
+        <h2 class="flex py-6 pl-12 font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-tight">
+            CREE UN USUARIO
+        </h2>
         
         <div class="flex flex-col items-center">
             
