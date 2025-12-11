@@ -1,9 +1,11 @@
 <template>
-  <SelectUser/>
+  <SelectSurvey/>
+  <UsersPage/>
+
 </template>
 
 <script lang="ts" setup>
-import SelectUser from './users/pages/SelectUser.vue';
+import SelectSurvey from './surveys/SelectSurvey.vue';
 </script>
 
 <style scoped>

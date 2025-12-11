@@ -22,7 +22,7 @@
     </p>
 
     <!-- Botón -->
-    <BaseButton type="submit" class="bg-blue-500 mt-14 hover:bg-verde-personalizado hover:text-azul-personalizado">
+    <BaseButton type="submit" class="bg-blue-500 text-white mt-14 hover:bg-verde-personalizado hover:text-azul-personalizado">
       Ingresar
     </BaseButton>
 

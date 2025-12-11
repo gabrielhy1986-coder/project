@@ -22,11 +22,24 @@
         <section class="border-2 border-azul-personalizado flex-1 p-4">
           <h2 class="font-semibold text-xl">Estados Generales</h2>
           <div class="flex justify-around items-center h-full">
-            <div><p>✓ Completadas</p></div>
             <div>
-              <FontAwesomeIcon :icon="['far', 'circle-pause']" />
-              <p> En progreso</p></div>
-            <div><p>⛔ Pendientes</p></div>
+              <p class="flex items-center"> 
+                <FontAwesomeIcon icon="fa-solid fa-circle-check" class="flex px-3 text-2xl text-green-500"/>
+                Completadas
+              </p>
+            </div>
+            <div>
+              <p class="flex items-center"> 
+                <FontAwesomeIcon icon="fa-solid fa-circle-pause" class="flex px-3 text-2xl text-yellow-300"/>
+                En progreso
+              </p>
+            </div>
+            <div>
+              <p class="flex items-center"> 
+                <FontAwesomeIcon icon="fa-solid fa-circle-xmark" class="flex px-3 text-2xl text-red-600"/>
+                Pendientes
+              </p>
+            </div>
           </div>
         </section>
       </div>

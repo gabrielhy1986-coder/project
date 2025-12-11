@@ -5,10 +5,30 @@ import './assets/index.css'
 import { library } from "@fortawesome/fontawesome-svg-core";
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 
-import { faBars, faPencil } from "@fortawesome/free-solid-svg-icons";
-import { faUser, faCircleUser, faTrashCan, faStar } from "@fortawesome/free-regular-svg-icons";
+import { faBars, 
+    faFileLines, 
+    faCirclePause, 
+    faCircleCheck, 
+    faCircleXmark, 
+    faPencil, 
+    faFileCirclePlus
+} from "@fortawesome/free-solid-svg-icons";
 
-library.add(faBars, faUser, faCircleUser, faTrashCan, faPencil, faStar);
+import { faUser, faCircleUser,faTrashCan, faStar } from "@fortawesome/free-regular-svg-icons";
+
+library.add(
+    faBars, 
+    faUser, 
+    faFileLines, 
+    faCirclePause, 
+    faCircleCheck, 
+    faCircleXmark, 
+    faCircleUser, 
+    faTrashCan, 
+    faPencil, 
+    faStar,
+    faFileCirclePlus
+);
 
 const app = createApp(App);
 
