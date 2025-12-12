@@ -4,7 +4,9 @@
     <div class="flex items-center space-x-2">
       <!-- Ícono menú -->       
       <Menu/>
-      <FlexisurveyTitle class="flex"/>
+      <router-link to="/dashboard" class="flex items-center">
+        <FlexisurveyTitle/>
+      </router-link>
     </div>
 
     <!-- Sección derecha: icono usuario + texto -->

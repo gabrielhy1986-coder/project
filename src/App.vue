@@ -1,11 +1,11 @@
 <template>
-  <SelectSurvey/>
-  <UsersPage/>
+  <RouterView/>
 
 </template>
 
 <script lang="ts" setup>
-import SelectSurvey from './surveys/SelectSurvey.vue';
+import { RouterView } from 'vue-router';
+
 </script>
 
 <style scoped>
