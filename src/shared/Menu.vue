@@ -2,8 +2,7 @@
   <nav>
     <MenuButton @toggle="toggleMenu" class="text-azul-personalizado text-2xl"/>
 
-    <div v-if="open">
-      
+    <div v-if="open">      
         <LeftSideBar/>
     </div>
   </nav>

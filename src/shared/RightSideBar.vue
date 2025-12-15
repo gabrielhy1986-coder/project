@@ -2,13 +2,13 @@
   <div>
     <div class="flex flex-col w-64 h-full bg-azul-claro-personalizado p-4 fixed">
 
-      <button class="bg-white text-azul-personalizado font-semibold text-xl flex p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300"
+      <button class="items-center bg-white text-azul-personalizado font-semibold text-xl flex p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300"
         v-for="item in menu"
         :key="item.label"
         @click="handleClick(item.route)"
       >
         
-        <FontAwesomeIcon :icon="item.icon" class="text-|xl" />
+        <FontAwesomeIcon :icon="item.icon" class="text-xl pr-2" />
 
        
         <span>{{ item.label }}</span>
@@ -20,8 +20,6 @@
 
 <script setup>
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-import { fas } from "@fortawesome/free-solid-svg-icons";
-import { far } from "@fortawesome/free-regular-svg-icons";
 import { useRouter } from 'vue-router';
 
 const router = useRouter();
@@ -33,17 +31,17 @@ defineEmits({});
 const menu = [
   { 
     label: "Mis Datos",
-    icon: [fas, "list-ul"],
+    icon: "fa-solid fa-list-ul",
     route: "/myData"
   },
   { 
     label: "Configuración",
-    icon: [far, "wrench"],
+    icon: "fa-solid fa-wrench",
     route: "/settings"
   },
   { 
     label: "Cerrar Sesión",
-    icon: [fas, "arrow-right-from-bracket"]
+    icon: "fa-solid fa-arrow-right-from-bracket"
   },
 ];
 

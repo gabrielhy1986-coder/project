@@ -6,7 +6,13 @@ import router from './router';
 import { library } from "@fortawesome/fontawesome-svg-core";
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 
-import { faBars, 
+import { faBars,
+    faUserGroup,
+    faChartSimple,
+    faDownload,
+    faWrench,
+    faListUl,
+    faArrowRightFromBracket, 
     faFileLines, 
     faCirclePause, 
     faCircleCheck, 
@@ -15,10 +21,19 @@ import { faBars,
     faFileCirclePlus
 } from "@fortawesome/free-solid-svg-icons";
 
-import { faUser, faCircleUser,faTrashCan, faStar } from "@fortawesome/free-regular-svg-icons";
+import { faClipboard, faBell, faCalendar, faUser, faCircleUser,faTrashCan, faStar } from "@fortawesome/free-regular-svg-icons";
 
 library.add(
-    faBars, 
+    faBars,
+    faUserGroup,
+    faClipboard,
+    faChartSimple,
+    faCalendar,
+    faBell,
+    faDownload,
+    faWrench,
+    faListUl,
+    faArrowRightFromBracket, 
     faUser, 
     faFileLines, 
     faCirclePause, 
