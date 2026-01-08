@@ -3,7 +3,9 @@
         <TopBar/>
     </header>
     <main class="bg-azul-personalizado bg-opacity-50 h-screen">
-        <h1 class="flex justify-center font-bold text-4xl p-6 tracking-tight">Exportar Datos</h1>
+        <h1 class="flex py-6 pl-12 font-semibold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-tight">
+            EXPORTAR DATOS
+        </h1>
     </main>
 </template>
 

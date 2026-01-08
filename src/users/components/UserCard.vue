@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-import { defineProps } from "vue";
+import { DefineProps } from "vue";
 
 defineProps({
   user: {

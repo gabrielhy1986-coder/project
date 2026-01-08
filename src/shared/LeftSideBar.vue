@@ -1,8 +1,8 @@
 <template>
 <div>
-    <div class="flex flex-col w-64 h-full bg-azul-claro-personalizado fixed">
+    <div class="flex flex-col w-64 h-full bg-azul-claro-personalizado fixed z-50">
 
-      <div class="relative">
+      <div class="relative ">
         <button
           class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex items-center p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full"
           @mouseenter="isUsersDropdownOpen = true"
@@ -85,28 +85,28 @@
           @mouseleave="isScheduleDropdownOpen = false"
         >
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
+            <button @click="handleClick('/scheduleSurvey')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
               Programar Encuesta
             </button>
           </div>
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
+            <button @click="handleClick('/aboutToStart')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
               Encuestas Próximas a Iniciar
             </button>            
           </div>
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
+            <button @click="handleClick('/startedSurvey')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
               Encuestas Iniciadas
             </button>
           </div>
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
+            <button @click="handleClick('/aboutToClose')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
               Encuestas Próximas a Cerrar
             </button>            
           </div>
           
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
+            <button @click="handleClick('/closedSurvey')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex flex-col items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full ">
               Encuestas Cerradas
             </button>            
           </div>
@@ -130,12 +130,12 @@
           @mouseleave="isNotificationsDropdownOpen = false"
         >
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full">
+            <button @click="handleClick('/createAlert')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full">
               Generar Alerta
             </button>
           </div>
           <div>
-            <button @click="handleClick('/')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full">
+            <button @click="handleClick('/viewAlerts')" class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex items-start p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300 w-full">
               Ver Alertas
             </button>
           </div>
@@ -146,7 +146,7 @@
 
       <button
         class="bg-verde-personalizado text-azul-personalizado font-semibold text-xl flex p-2 border-2 border-azul-personalizado hover:bg-azul-personalizado hover:text-white transition-colors duration-300"
-        @click="handleClick('/')"
+        @click="handleClick('/exportData')"
       >
         <FontAwesomeIcon icon="fa-solid fa-download"/>
         <span class="pl-3">Exportar</span>

@@ -40,7 +40,18 @@ const username = ref("");
 const password = ref("");
 const errorMessage = ref("");
 
+const submitForm = () => {
+  errorMessage.value = ""; 
 
+  if (!username.value || !password.value) {
+    errorMessage.value = "* Por favor, ingrese su usuario y contraseña.";
+    return; // Detiene la ejecución si hay un error
+  }
+
+  // 3. Lógica de Autenticación (si la validación es exitosa)
+  console.log("Formulario enviado con:", username.value, password.value);
+  // Aquí puedes agregar la llamada a tu API (ej: axios.post('/login', ...))
+};
 
 </script>
 

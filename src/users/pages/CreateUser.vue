@@ -31,7 +31,7 @@
             ]"
         /> 
         <div class="flex items-center">
-            <BaseButton type="submit" class="bg-blue-500 mt-14 hover:bg-verde-personalizado hover:text-azul-personalizado w-40">
+            <BaseButton type="submit" class="bg-blue-500 text-white mt-14 hover:bg-verde-personalizado hover:text-azul-personalizado w-40">
             Crear
             </BaseButton>
         </div>

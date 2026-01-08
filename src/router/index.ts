@@ -3,6 +3,13 @@ import LoginPage from '@/auth/pages/LoginPage.vue';
 import Dashboard from '@/core/Dashboard.vue';
 import Export from '@/export/Export.vue';
 import Metrics from '@/metrics/Metrics.vue';
+import CreateAlert from '@/notifications/CreateAlert.vue';
+import ViewAlerts from '@/notifications/ViewAlerts.vue';
+import AboutToClose from '@/schedule/AboutToClose.vue';
+import AboutToStart from '@/schedule/AboutToStart.vue';
+import ClosedSurvey from '@/schedule/ClosedSurvey.vue';
+import ScheduleSurvey from '@/schedule/ScheduleSurvey.vue';
+import StartedSurvey from '@/schedule/StartedSurvey.vue';
 import DesignSurvey from '@/surveys/DesignSurvey.vue';
 import SelectSurvey from '@/surveys/SelectSurvey.vue';
 import CreateUser from '@/users/pages/CreateUser.vue';
@@ -45,6 +52,51 @@ const router = createRouter({
         component: DesignSurvey
     },
     {
+        path: "/metrics",
+        name: "metrics",
+        component: Metrics
+    },
+    {
+      path: "/scheduleSurvey",
+      name: "scheduleSurvey",
+      component: ScheduleSurvey
+    },
+    {
+      path: "/aboutToStart",
+      name: "aboutToStart",
+      component: AboutToStart
+    },
+    {
+      path: "/startedSurvey",
+      name: "startedSurvey",
+      component: StartedSurvey
+    },
+    {
+      path: "/aboutToClose",
+      name: "aboutToClose",
+      component: AboutToClose
+    },
+    {
+      path: "/closedSurvey",
+      name: "closedSurvey",
+      component: ClosedSurvey
+    },
+    {
+      path: "/createAlert",
+      name: "createAlert",
+      component: CreateAlert
+    },
+    {
+      path: "/viewAlerts",
+      name: "viewAlerts",
+      component: ViewAlerts
+    },
+    {
+        path: "/exportData",
+        name: "exportData",
+        component: Export
+    },
+    {
         path: "/myData",
         name: "myData",
         component: MyData
@@ -53,16 +105,6 @@ const router = createRouter({
         path: "/settings",
         name: "settings",
         component: Settings
-    },
-    {
-        path: "/metrics",
-        name: "metrics",
-        component: Metrics
-    },
-    {
-        path: "/exportData",
-        name: "exportData",
-        component: Export
     }
   ]
 });
